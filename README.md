@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Taqi Abbas Haideri
+- 🎓 First-year B.Tech CSE (AI & ML) @ Chandigarh University
+- 👨‍💻 Learning C, C++, Python, and Data Structures
+- 🚀 Aspiring AI Engineer | Focused on building real-world projects
+- 📘 Currently working on: mastering C fundamentals and GitHub
 
-<!--
-**taqi-ai/taqi-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌱 Skills I'm Learning
+- Programming: C, C++, Python
+- Tools: Git, GitHub, Linux, VS Code
+- Concepts: Data Structures, Algorithms, AI Basics
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me:
+- [LinkedIn](https://www.linkedin.com/in/mohd-taqi-abbas-haideri-480625255)
