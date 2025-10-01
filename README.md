@@ -1,11 +1,11 @@
 # 👋 Hi, I'm Mohd Taqi Abbas Haideri
 - 🎓 First-year B.Tech CSE (AI & ML) @ Chandigarh University
-- 👨‍💻 Learning C, C++, Python, and Data Structures
+- 👨‍💻 Learning C, C++, Java,Python, and Data Structures
 - 🚀 Aspiring AI Engineer | Focused on building real-world projects
-- 📘 Currently working on: mastering C fundamentals and GitHub
+- 📘 Currently working on: mastering C++ fundamentals and Python 
 
 ## 🌱 Skills I'm Learning
-- Programming: C, C++, Python
+- Programming: C, C++, Python,Java
 - Tools: Git, GitHub, Linux, VS Code
 - Concepts: Data Structures, Algorithms, AI Basics
 
