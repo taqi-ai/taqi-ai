@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Taqi Abbas Haideri
+# 👋 Hi, I'm Mohd Taqi Abbas Haideri
 - 🎓 First-year B.Tech CSE (AI & ML) @ Chandigarh University
 - 👨‍💻 Learning C, C++, Python, and Data Structures
 - 🚀 Aspiring AI Engineer | Focused on building real-world projects
